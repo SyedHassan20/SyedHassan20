@@ -4,21 +4,11 @@
 <br>
 
 
-Hi there 👋 <be>
-I'm a biologist turned bioinformatician with a passion for efficient, replicable, and clear scientific solutions. I specialize in simulating biological concepts and statistical analyses of biological datasets.
+## Hi, I’m Hassan 👋
 
-- 🔭 I’m a Bioinformatics PhD Student at UCSF.
-- 🔭 I’m a Graduate in Biochemistry from Minerva University.
-- 📓 I am proficient in Python (+ React & Django), R (+ RShiny), Mathematica, and ML (Tensorflow, Keras, PyTorch, Sckit-learn).
-- 🤔 I’m learning more about protein modeling, multi-omics data analysis, and how computational tools can drive discoveries in structural biology and drug development.
-- 📫 How to reach me: hassanbukhari605@gmail.com
-- 😄 Pronouns: He/Him/His
-- ⚡ Fun fact: I have lived in 6 countries over 4 years of undergrad, participating in diverse labs every single semester.
+I’m a computational biology PhD student at UCSF in the Biological and Medical Informatics program. I build machine learning models and research software for Alzheimer’s disease and reproductive health. Right now, I’m using single-cell models to study how brain cells change with age and how those changes differ in Alzheimer’s disease.
 
-**Latest Accomplishments:**
-
-- **CGA** - A Chemical-Gene Atlas for visualizing gene-chemical interactions with network plots for lethal genes in pre and post-natal diseases.
-- **antiCLUST** – An automated tool for balanced batch assignment in high-throughput sequencing, minimizing batch effects for unbiased multi-omics and ribosome profiling analysis.
+I studied biochemistry and data science at Minerva University, worked across seven countries before turning 21, and spent a summer making antibody–drug conjugates at Bristol Myers Squibb. Alongside my PhD, I’m pursuing a question I keep coming back to: can we reverse liver fibrosis?
 <br><br>
 
 <!--
